@@ -1,0 +1,36 @@
+Full Name,E-mail ,Phone No.,Applied For,Status,Notice Period,Exp,Expected CTC,Current Company,City,Key Skills,Source,Available From,Remarks,Internal Ref
+  AMIT KUMAR ,Amit.Kumar@Example.com ,98765 43210,Frontend Engineer,Applied,30 days,3 yrs,12 LPA,infosys,bengaluru,"React, JavaScript, react",LinkedIn,,,R-001
+"sharma, kavya",kavya.sharma@example.com,+91-99887-76655,frontend engineer ,Phone Screen,Immediate,2y 6m,"₹9,50,000",Accenture,Pune,Vue; JavaScript; CSS,Naukri,,Strong portfolio,R-002
+Deepak Rao,deepak.rao[at]example.com,09123456789,Backend Engg,Tech Interview,2 months,5,18L,Zomato,Gurgaon,Node.js | MongoDB | Redis,Referral,,,R-003
+meera pillai,MEERA.PILLAI@EXAMPLE.COM,9.87654E+09,Data Analyst,shortlisted,15d,1.5 years,7.5 lakhs,Mu Sigma,hyderabad,"SQL, Excel",Campus,,,R-004
+,,,,,,,,,,,,,,
+Arjun Nair,arjun.nair@example,12345,FE Engineer,Offered,1 month,4 yrs,16 LPA,Swiggy,Bengaluru,"React,Redux",LinkedIn,,Negotiating joining bonus,R-006
+Kavya Sharma,KAVYA.SHARMA@example.com ,,Frontend Engineer,screening,0,2.5,,Accenture,Pune,"Vue, TypeScript",Naukri,,Duplicate entry from referral sheet,R-007
+Farhan Qureshi,farhan.q@example.com,+44 7700 900123,Backend Engineer,rej,3 months,6 yrs,25 LPA,Amazon,London,"Java, AWS",LinkedIn,,Relocation issue,R-008
+Ishita Bose,ishita.bose@example.com,9876501234,Product Designer,interviewing,45 days,4,20,Swiggy,Kolkata,"Figma, Sketch",Dribbble,15/01/2027,,R-009
+Siddharth Jain,sid.jain@example.com,9988001122,Data Analyst,Round 2,90,7 yrs,28 LPA,Fractal,Mumbai,"Python, SQL, Tableau",Referral,,,R-010
+Tanvi Desai,tanvi.desai@example.com,98200 11223,UX Designer,Applied,30-45 days,fresher,6 LPA,,Ahmedabad,Figma,Careers page,,,R-011
+Rajesh Kumar,rajesh.k@example.com,9811122233,DevOps Engineer,new,60 days,8 yrs,30 LPA,Wipro,Noida,"Kubernetes, Terraform",Naukri,,,R-012
+nikhil gupta,nikhil.gupta@example.com,8800112233,backend engineer,Hired,,3 years,"15,00,000",Ola,Bengaluru,"Go, gRPC",LinkedIn,,,R-013
+Aisha Khan,aisha.khan@example.com,+91 90000 12345,Frontend Engineer,Final Round,3,5+,22 LPA,PhonePe,Bengaluru,"React, Next.js, Testing",Referral,,,R-014
+Varun Malhotra,varun.m@example.com,7700112233,Sr. Data Analyst,offer accepted,Serving notice - 20 days left,6 yrs,24 LPA,Tiger Analytics,Chennai,"SQL, dbt, Looker",LinkedIn,,,R-015
+Priya Sharma,priya.sharma@example.com,9845012345,Frontend Engineer,Interview,30 days,4 yrs,18 LPA,Flipkart,Bengaluru,"React, TypeScript",LinkedIn,,Already in our system,R-016
+Gaurav Sethi,gaurav.sethi@example.com,99-11-22-33-44,Backend Engineer,Not Selected,N/A,4 yrs,85k/month,Startup,Delhi,"PHP, Laravel",Naukri,,,R-017
+Ritika Saxena,ritika.saxena@example.com,9819988776,Data Analyst,Screen,6 wks,2,10 LPA,EY,Mumbai,"Excel, Power BI, SQL",Campus,"Jan 5, 2027",,R-018
+Harsh Vardhan,mailto:harsh.v@example.com,+91 98111 22334,Product Designer,Applied,15 days,3 yrs,14 LPA,Myntra,Bengaluru,"Figma, Illustration",Behance,,,R-019
+Sneha Kulkarni,sneha.k@example.com,9822001122,Frontend Engineer,On Hold,60 days,4 yrs,17 LPA,Capgemini,Pune,"Angular, RxJS",Naukri,,Paused by hiring manager,R-020
+,unknown.person@example.com,9000000001,Backend Engineer,Applied,30 days,3,12 LPA,,,,,,Name missing in source sheet,R-021
+Mohit Agarwal,mohit.agarwal@example.com,9876123450,backend engineer,Offer Sent,Immediately,2 yrs 6 months,12.5 LPA,Freelance,Jaipur,"Node.js, Express",Referral,2026-12-10,,R-022
+Zoya Sheikh,zoya.sheikh@example.com,,Data Analyst,Phone screening,1 mo,18 months,8 LPA,Genpact,Gurgaon,"SQL, R",LinkedIn,03/04/2027,,R-023
+Kunal Bhatt,kunal.bhatt@example.com,9898989898,Product Designer,offer declined,30 days,5 yrs,19 LPA,Razorpay,Bengaluru,Figma,Referral,,Took a counter offer,R-024
+Anjali Menon,anjali.menon@example.com,9447001122,Front-End Engineer,Applied,2 Months,1 yr,8 LPA,UST,Trivandrum,"HTML, CSS, JavaScript",Careers page,46400,,R-025
+Yash Thakur,yash.thakur@example.com,9012345678,Backend Engineer,R1,30 Days,3 Yrs,13 LPA,Paytm,Noida,"Java, Spring Boot",LinkedIn,,,R-026
+Divya Krishnan,divya.k@example.com,9840011223,Data Analyst,Applied,0 days,0,5 LPA,fresher,Chennai,"Python, SQL",Campus,,,R-027
+,,,,,,,,,,,,,,
+Omkar Patil,OMKAR.PATIL@example.com,9850011223,Frontend engineer,TECHNICAL ROUND,45 Days,6,24 lpa,Persistent,PUNE,React; Node.js; AWS,Referral,,,R-029
+Bhavna Joshi,bhavna.joshi@example.com,9811099887,Product Designer,Shortlisted,1-2 months,3,15 LPA,Paytm,Noida,"Figma, Motion",LinkedIn,,,R-030
+Amit K,,+91 98765 43210,Frontend Engineer,Applied,,3,,,Bangalore,"React, CSS",Referral sheet,,Same person as R-001?,R-031
+Rahul Verma,rahul.verma@example.com,9900112233,Backend Engineer,Screening,90 days,7 yrs,30 LPA,Paytm,Noida,"Node.js, MongoDB",LinkedIn,,Already in our system,R-032
+Leela Prasad,leela.prasad@example.com,9000011122,Data Analyst,Interview,15 days,4 yrs,$40k,Remote US startup,Vizag,"SQL, Python",LinkedIn,,,R-033
+Chetan Reddy,chetan.reddy@example.com,9701122334,Backend Engineer,screening,Notice: 30 days (negotiable),5 years,20 LPA,Infosys,Hyderabad,"Python, FastAPI",Naukri,,,R-034
+Pallavi Sinha,pallavi.sinha@example.com,9334455667,Frontend Engineer,Applied,15,2,11 LPA,TCS,Patna,React,Careers page,31/02/2027,,R-035
